@@ -1,7 +1,7 @@
 import { vi } from 'vitest';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
-import { App } from './app';
+import { App } from '@app/app';
 
 vi.mock('phaser', () => {
   class MockScene {
