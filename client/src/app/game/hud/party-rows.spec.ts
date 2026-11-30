@@ -1,4 +1,4 @@
-import { PartyMemberStatus } from '../services/game';
+import { PartyMemberStatus } from '../../services/game';
 import { PANEL_W_CHARS } from './shell-layout';
 import { partyRows } from './party-rows';
 

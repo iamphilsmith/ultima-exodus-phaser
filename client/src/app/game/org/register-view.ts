@@ -2,8 +2,8 @@ import Phaser from 'phaser';
 import { OrgContext, OrgView } from './org-view';
 import { registerRows } from './register-rows';
 import { RosterSnapshot } from '../../services/roster';
-import { writeText, writeTextCentered } from '../bitmap-text';
-import { EGA_BRIGHT_BLUE, EGA_GREEN, EGA_RED, EGA_WHITE } from '../shell-layout';
+import { writeText, writeTextCentered } from '../hud/bitmap-text';
+import { EGA_BRIGHT_BLUE, EGA_GREEN, EGA_RED, EGA_WHITE } from '../hud/shell-layout';
 
 const ROW_X = 20;
 const ROW_START_Y = 22;

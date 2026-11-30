@@ -1,8 +1,8 @@
 import Phaser from 'phaser';
 import { OrgContext, OrgView } from './org-view';
 import { TerminateCharacterForm } from './terminate-character-form';
-import { writeText, writeTextCentered } from '../bitmap-text';
-import { EGA_CYAN, EGA_GREEN, EGA_RED, EGA_WHITE } from '../shell-layout';
+import { writeText, writeTextCentered } from '../hud/bitmap-text';
+import { EGA_CYAN, EGA_GREEN, EGA_RED, EGA_WHITE } from '../hud/shell-layout';
 
 const LABEL_X = 24;
 const TITLE_Y = 30;

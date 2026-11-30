@@ -2,8 +2,8 @@ import Phaser from 'phaser';
 import { OrgContext, OrgView } from './org-view';
 import { RegisterView } from './register-view';
 import { FormPartyView } from './form-party-view'; 
-import { writeTextCentered } from '../bitmap-text';
-import { EGA_CYAN, EGA_GREEN, EGA_RED, EGA_WHITE } from '../shell-layout';
+import { writeTextCentered } from '../hud/bitmap-text';
+import { EGA_CYAN, EGA_GREEN, EGA_RED, EGA_WHITE } from '../hud/shell-layout';
 import { CreateCharacterView } from './create-character-view';
 import { TerminateCharacterView } from './terminate-character-view';
 

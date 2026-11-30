@@ -3,7 +3,7 @@ import { MapData } from '../services/map';
 import { PartyPosition } from '../services/game';
 import { lookupTile } from './map-tile';
 import { MapView } from './map-view';
-import { tilePixel } from './shell-layout';
+import { tilePixel } from './hud/shell-layout';
 
 const AVATAR_FRAME = 20; // party avatar in the 'tiles' sheet
 
