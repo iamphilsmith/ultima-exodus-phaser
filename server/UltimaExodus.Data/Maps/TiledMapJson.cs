@@ -11,6 +11,6 @@ internal class TiledMapJson
 
 internal class TiledLayerJson
 {
-    public string Name { get; set; }
+    public string Name { get; set; } = "";
     public int[] Data { get; set; } = [];
 }
