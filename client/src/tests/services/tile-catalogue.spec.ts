@@ -1,7 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
-import { TileCatalogueData, TileCatalogueService } from './tile-catalogue';
+import { TileCatalogueData, TileCatalogueService } from '@app/services/tile-catalogue';
 
 const DATA: TileCatalogueData = {
     default: { solid: false, visionBlocking: false },
