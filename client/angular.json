@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "client-angular": {
+    "client": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -59,10 +59,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "client-angular:build:production"
+              "buildTarget": "client:build:production"
             },
             "development": {
-              "buildTarget": "client-angular:build:development"
+              "buildTarget": "client:build:development"
             }
           },
           "defaultConfiguration": "development"
