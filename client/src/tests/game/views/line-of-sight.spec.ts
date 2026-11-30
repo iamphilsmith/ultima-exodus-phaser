@@ -1,4 +1,4 @@
-import { canSee } from './line-of-sight';
+import { canSee } from '@app/game/views/line-of-sight';
 
 /** Build a vision-blocker lookup from a list of [dx, dy] offsets  */
 const blockersAt =

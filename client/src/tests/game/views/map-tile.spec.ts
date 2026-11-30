@@ -1,4 +1,4 @@
-import { lookupTile, wrap } from './map-tile';
+import { lookupTile, wrap } from '@app/game/views/map-tile';
 
 // 3x3 map; each tile's value is its position in reading order:
 //   0 1 2
