@@ -1,5 +1,5 @@
-import { HeroOptionsData } from '../../services/hero-options';
-import { CreateCharacterForm } from './create-character-form';
+import { HeroOptionsData } from '@app/services/hero-options';
+import { CreateCharacterForm } from '@app/game/org/create-character-form';
 
 const OPTIONS: HeroOptionsData = {
     sexes: [{ name: 'Male', initial: 'M' }, { name: 'Female', initial: 'F' }],

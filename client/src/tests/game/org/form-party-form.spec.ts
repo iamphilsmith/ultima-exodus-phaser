@@ -1,5 +1,5 @@
-import { CreationLimits } from '../../services/hero-options';
-import { FormPartyForm, FormPartyOutcome } from './form-party-form';
+import { CreationLimits } from '@app/services/hero-options';
+import { FormPartyForm, FormPartyOutcome } from '@app/game/org/form-party-form';
 
 const LIMITS: CreationLimits = {
     maxNameLength: 12, minStat: 0, maxStat: 25, statTotal: 50, rosterSize: 20, partySize: 4,

@@ -1,5 +1,5 @@
-import { CreationLimits } from '../../services/hero-options';
-import { TerminateCharacterForm, TerminateOutcome } from './terminate-character-form';
+import { CreationLimits } from '@app/services/hero-options';
+import { TerminateCharacterForm, TerminateOutcome } from '@app/game/org/terminate-character-form';
 
 const LIMITS: CreationLimits = {
     maxNameLength: 12, minStat: 0, maxStat: 25, statTotal: 50, rosterSize: 20, partySize: 4,

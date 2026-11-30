@@ -1,4 +1,4 @@
-import { TextLineInput } from './text-line-input';
+import { TextLineInput } from '@app/game/org/text-line-input';
 
 describe('TextLineInput', () => {
     function make(maxLength: number) {

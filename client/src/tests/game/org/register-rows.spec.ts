@@ -1,5 +1,5 @@
-import { RosterEntrySnapshot } from '../../services/roster';
-import { registerRow, registerRows } from './register-rows';
+import { RosterEntrySnapshot } from '@app/services/roster';
+import { registerRow, registerRows } from '@app/game/org/register-rows';
 
 describe('registerRow', () => {
     it('shows an empty entry', () => {

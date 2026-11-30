@@ -1,4 +1,4 @@
-import { NumericLineInput } from './numeric-line-input';
+import { NumericLineInput } from '@app/game/org/numeric-line-input';
 
 describe('NumericLineInput', () => {
     function make(maxDigits: number) {
