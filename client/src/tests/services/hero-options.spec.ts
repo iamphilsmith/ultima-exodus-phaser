@@ -1,7 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
-import { HeroOptionsData, HeroOptionsService } from './hero-options';
+import { HeroOptionsData, HeroOptionsService } from '@app/services/hero-options';
 
 const DATA: HeroOptionsData = {
     sexes: [{ name: 'Male', initial: 'M' }, { name: 'Female', initial: 'F' }],

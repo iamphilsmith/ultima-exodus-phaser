@@ -1,7 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
-import { CreateHeroRequest, RosterService, RosterSnapshot } from './roster';
+import { CreateHeroRequest, RosterService, RosterSnapshot } from '@app/services/roster';
 
 const ROSTER: RosterSnapshot = {
     entries: Array.from({ length: 20 }, (_, i) => ({ entry: i + 1, hero: null, partyPosition: null })),
