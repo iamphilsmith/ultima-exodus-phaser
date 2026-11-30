@@ -1,4 +1,4 @@
-import { menuOutcome, NEED_PARTY_MESSAGE } from './main-menu-actions';
+import { menuOutcome, NEED_PARTY_MESSAGE } from '@app/game/scenes/main-menu-actions';
 
 describe('menuOutcome', () => {
     it('R returns to the intro whether or not a party exists', () => {
