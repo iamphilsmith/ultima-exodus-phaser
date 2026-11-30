@@ -1,4 +1,4 @@
-import { PendingAttack } from './pending-attack';
+import { PendingAttack } from '@app/game/input/pending-attack';
 
 describe('PendingAttack', () => {
   it('starts out not waiting', () => {
