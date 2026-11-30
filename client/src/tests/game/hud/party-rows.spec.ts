@@ -1,6 +1,6 @@
-import { PartyMemberStatus } from '../../services/game';
-import { PANEL_W_CHARS } from './shell-layout';
-import { partyRows } from './party-rows';
+import { PartyMemberStatus } from '@app/services/game';
+import { PANEL_W_CHARS } from '@app/game/hud/shell-layout';
+import { partyRows } from '@app/game/hud/party-rows';
 
 const member = (overrides: Partial<PartyMemberStatus> = {}): PartyMemberStatus => ({
     slot: 1, name: 'Gregory', condition: 'G', type: 'MHF',

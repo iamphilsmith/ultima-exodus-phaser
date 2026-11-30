@@ -1,4 +1,4 @@
-import { logRows } from './log-rows';
+import { logRows } from '@app/game/hud/log-rows';
 
 const entries = (... texts: string[]) => texts.map(text => ({ text }));
 

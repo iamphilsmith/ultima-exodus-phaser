@@ -1,4 +1,4 @@
-import { centredStartX, tilePixel, MAP_PX, MAP_X, MAP_Y, TILE, VIEW_TILES } from './shell-layout';
+import { centredStartX, tilePixel, MAP_PX, MAP_X, MAP_Y, TILE, VIEW_TILES } from '@app/game/hud/shell-layout';
 
 describe('centredStartX', () => {
     it('centres normal-size text', () => {
