@@ -1,6 +1,6 @@
 import { vi } from 'vitest';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { GameCanvas } from './game-canvas';
+import { GameCanvas } from '@app/game-canvas/game-canvas';
 
 vi.mock('phaser', () => {
   class MockScene {
