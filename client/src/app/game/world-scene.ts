@@ -1,5 +1,5 @@
-import { InputService } from './input-service'
-import { InputDirection } from './input-direction'
+import { InputService } from './input/input-service'
+import { InputDirection } from './input/input-direction'
 import { CompassDirection, GameStateSnapshot, LogEntry, GameService, PartyStatus } from '../services/game';
 import { MapView } from './map-view';
 import { OverworldView } from './overworld-view';
@@ -8,7 +8,7 @@ import { TileCatalogueService } from '../services/tile-catalogue';
 import { logRows } from './log-rows';
 import { partyRows } from './party-rows';
 import { loadSpritesheetOnce } from './assets';
-import { PendingAttack } from './pending-attack';
+import { PendingAttack } from './input/pending-attack';
 import { MapCategory, MapData, MapService } from '../services/map';
 
 import Phaser from 'phaser';
