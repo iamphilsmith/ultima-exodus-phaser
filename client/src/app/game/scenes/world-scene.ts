@@ -1,15 +1,15 @@
-import { InputService } from './input/input-service'
-import { InputDirection } from './input/input-direction'
-import { CompassDirection, GameStateSnapshot, LogEntry, GameService, PartyStatus } from '../services/game';
-import { MapView } from './views/map-view';
-import { OverworldView } from './views/overworld-view';
-import { ConflictView } from './views/conflict-view';
-import { TileCatalogueService } from '../services/tile-catalogue';
-import { logRows } from './hud/log-rows';
-import { partyRows } from './hud/party-rows';
-import { loadSpritesheetOnce } from './hud/assets';
-import { PendingAttack } from './input/pending-attack';
-import { MapCategory, MapData, MapService } from '../services/map';
+import { InputService } from '../input/input-service'
+import { InputDirection } from '../input/input-direction'
+import { CompassDirection, GameStateSnapshot, LogEntry, GameService, PartyStatus } from '../../services/game';
+import { MapView } from '../views/map-view';
+import { OverworldView } from '../views/overworld-view';
+import { ConflictView } from '../views/conflict-view';
+import { TileCatalogueService } from '../../services/tile-catalogue';
+import { logRows } from '../hud/log-rows';
+import { partyRows } from '../hud/party-rows';
+import { loadSpritesheetOnce } from '../hud/assets';
+import { PendingAttack } from '../input/pending-attack';
+import { MapCategory, MapData, MapService } from '../../services/map';
 
 import Phaser from 'phaser';
 import {
@@ -29,8 +29,8 @@ import {
   EGA_WHITE,
   CHAR_ARROW_RIGHT,
   PANEL_W_CHARS
-} from './hud/shell-layout';
-import { charFrame, writeText } from './hud/bitmap-text';
+} from '../hud/shell-layout';
+import { charFrame, writeText } from '../hud/bitmap-text';
 
 // Overworld interpretation of the keys.
 const OVERWORLD_COMPASS: Record<InputDirection, CompassDirection> = {

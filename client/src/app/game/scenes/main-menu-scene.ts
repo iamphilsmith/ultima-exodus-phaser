@@ -1,9 +1,9 @@
 import Phaser from 'phaser';
-import { RosterService } from '../services/roster';
-import { loadSpritesheetOnce } from './hud/assets';
-import { writeTextCentered } from './hud/bitmap-text';
-import { MenuKey, MenuOutcome, menuOutcome, NEED_PARTY_MESSAGE } from './menu/main-menu-actions';
-import { EGA_CYAN, EGA_RED, EGA_WHITE } from './hud/shell-layout';
+import { RosterService } from '../../services/roster';
+import { loadSpritesheetOnce } from '../hud/assets';
+import { writeTextCentered } from '../hud/bitmap-text';
+import { MenuKey, MenuOutcome, menuOutcome, NEED_PARTY_MESSAGE } from './main-menu-actions';
+import { EGA_CYAN, EGA_RED, EGA_WHITE } from '../hud/shell-layout';
 
 const MESSAGE_Y = 140;
 const MENU_KEYS: readonly MenuKey[] = ['R', 'O', 'J'];

@@ -1,12 +1,12 @@
 import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy, inject } from '@angular/core';
 import { GameService } from '../services/game';
-import { WorldScene } from '../game/world-scene';
+import { WorldScene } from '../game/scenes/world-scene';
 import { MapService } from '../services/map';
 import { TileCatalogueService } from '../services/tile-catalogue';
 import Phaser from 'phaser';
-import { PartyOrganizationScene } from '../game/party-organization-scene';
-import { IntroScene } from '../game/intro-scene';
-import { MainMenuScene } from '../game/main-menu-scene';
+import { PartyOrganizationScene } from '../game/scenes/party-organization-scene';
+import { IntroScene } from '../game/scenes/intro-scene';
+import { MainMenuScene } from '../game/scenes/main-menu-scene';
 import { RosterService } from '../services/roster';
 import { HeroOptionsService } from '../services/hero-options';
 

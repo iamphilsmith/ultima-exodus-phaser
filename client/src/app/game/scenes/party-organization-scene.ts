@@ -1,10 +1,10 @@
 import Phaser from 'phaser';
-import { RosterService } from '../services/roster';
-import { HeroOptionsService } from '../services/hero-options';
-import { OrgView } from './org/org-view';
-import { OptionsMenuView } from './org/options-menu-view';
-import { loadSpritesheetOnce } from './hud/assets';
-import { BORDER, CANVAS_H, CANVAS_W, EGA_BLUE } from './hud/shell-layout';
+import { RosterService } from '../../services/roster';
+import { HeroOptionsService } from '../../services/hero-options';
+import { OrgView } from '../org/org-view';
+import { OptionsMenuView } from '../org/options-menu-view';
+import { loadSpritesheetOnce } from '../hud/assets';
+import { BORDER, CANVAS_H, CANVAS_W, EGA_BLUE } from '../hud/shell-layout';
 
 interface PartyOrganizationData {
   /** Scene key to return to when the player leaves. Defaults to 'main-menu'. */

@@ -1,10 +1,10 @@
 import Phaser from 'phaser';
-import { MapService, MapCategory } from '../services/map';
-import { loadSpritesheetOnce } from './hud/assets';
-import { writeTextCentered } from './hud/bitmap-text';
+import { MapService, MapCategory } from '../../services/map';
+import { loadSpritesheetOnce } from '../hud/assets';
+import { writeTextCentered } from '../hud/bitmap-text';
 import {
   BORDER, CANVAS_H, CANVAS_W, CHAR_H, TILE, EGA_BLUE, EGA_CYAN, EGA_WHITE,
-} from './hud/shell-layout';
+} from '../hud/shell-layout';
 
 const INTRO_TILES_H = 6;
 /** The divider bar between the title area and the map strip (y = 80). */
