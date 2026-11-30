@@ -2,7 +2,7 @@ using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using UltimaExodus.Data.Persistence;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Data;
 
 public class GameStatePersistenceTests : IDisposable
 {

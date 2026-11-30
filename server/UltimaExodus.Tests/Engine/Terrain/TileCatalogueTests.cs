@@ -1,6 +1,6 @@
 using UltimaExodus.Engine.Terrain;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.Terrain;
 
 public class TileCatalogueTests
 {

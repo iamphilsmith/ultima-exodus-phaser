@@ -1,7 +1,7 @@
 using UltimaExodus.Engine.Locations;
 using UltimaExodus.Engine.Maps;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.Locations;
 
 public class LocationCatalogueTests
 {

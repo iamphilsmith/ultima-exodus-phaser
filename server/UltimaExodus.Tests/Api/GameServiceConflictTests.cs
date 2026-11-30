@@ -10,7 +10,7 @@ using UltimaExodus.Engine.Movement;
 using UltimaExodus.Engine.State;
 using UltimaExodus.Engine.Terrain;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Api;
 
 public class GameServiceConflictTests : IDisposable
 {

@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using UltimaExodus.Data.Persistence;
 using UltimaExodus.Engine.Heroes;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Data;
 
 public class HeroPersistenceTests : IDisposable
 {

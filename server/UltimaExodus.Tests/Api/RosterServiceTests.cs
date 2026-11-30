@@ -5,7 +5,7 @@ using UltimaExodus.Api.Services;
 using UltimaExodus.Data.Persistence;
 using UltimaExodus.Engine.Heroes;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Api;
 
 public class RosterServiceTests : IDisposable
 {

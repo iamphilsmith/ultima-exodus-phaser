@@ -1,7 +1,7 @@
 using UltimaExodus.Engine.Heroes;
 using UltimaExodus.Engine.State;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.State;
 
 public class PartyStatusBuilderTests
 {

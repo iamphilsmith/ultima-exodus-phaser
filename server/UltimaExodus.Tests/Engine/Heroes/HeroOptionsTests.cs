@@ -1,6 +1,6 @@
 using UltimaExodus.Engine.Heroes;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.Heroes;
 
 public class HeroOptionsTests
 {

@@ -3,7 +3,7 @@ using UltimaExodus.Engine.Locations;
 using UltimaExodus.Engine.Maps;
 using UltimaExodus.Engine.Terrain;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Data;
 
 public class LocationCatalogueMapTests
 {

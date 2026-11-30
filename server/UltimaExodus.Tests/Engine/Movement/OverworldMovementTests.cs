@@ -1,7 +1,7 @@
 using UltimaExodus.Engine.Maps;
 using UltimaExodus.Engine.Movement;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.Movement;
 
 public class OverworldMovementTests
 {

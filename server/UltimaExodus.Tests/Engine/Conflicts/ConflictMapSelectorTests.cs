@@ -1,6 +1,6 @@
 using UltimaExodus.Engine.Conflicts;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.Conflicts;
 
 public class ConflictMapSelectorTests
 {

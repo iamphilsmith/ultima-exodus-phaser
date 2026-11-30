@@ -2,7 +2,7 @@ using UltimaExodus.Engine.Conflicts;
 using UltimaExodus.Engine.Maps;
 using UltimaExodus.Engine.Movement;
 
-namespace UltimaExodus.Engine.Tests;
+namespace UltimaExodus.Tests.Engine.Conflicts;
 
 public class AttackResolverTests
 {
