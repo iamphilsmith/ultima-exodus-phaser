@@ -1,10 +1,10 @@
 import Phaser from 'phaser';
-import { MapCategory, MapData } from '../services/map';
+import { MapCategory, MapData } from '../../services/map';
 import { lookupTile } from './map-tile';
-import { PartyPosition } from '../services/game';
-import { TileCatalogueService } from '../services/tile-catalogue';
+import { PartyPosition } from '../../services/game';
+import { TileCatalogueService } from '../../services/tile-catalogue';
 import { canSee } from './line-of-sight';
-import { EGA_BLACK, MAP_X, MAP_Y, TILE, VIEW_TILES } from './hud/shell-layout';
+import { EGA_BLACK, MAP_X, MAP_Y, TILE, VIEW_TILES } from '../hud/shell-layout';
 import { MapView } from './map-view';
 
 const VIEW_RADIUS = Math.floor(VIEW_TILES / 2); // 5 tiles either side of the party

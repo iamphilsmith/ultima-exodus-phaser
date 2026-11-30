@@ -1,9 +1,9 @@
 import { InputService } from './input/input-service'
 import { InputDirection } from './input/input-direction'
 import { CompassDirection, GameStateSnapshot, LogEntry, GameService, PartyStatus } from '../services/game';
-import { MapView } from './map-view';
-import { OverworldView } from './overworld-view';
-import { ConflictView } from './conflict-view';
+import { MapView } from './views/map-view';
+import { OverworldView } from './views/overworld-view';
+import { ConflictView } from './views/conflict-view';
 import { TileCatalogueService } from '../services/tile-catalogue';
 import { logRows } from './hud/log-rows';
 import { partyRows } from './hud/party-rows';

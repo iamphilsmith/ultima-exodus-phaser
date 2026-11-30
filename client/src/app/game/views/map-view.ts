@@ -1,4 +1,4 @@
-import { PartyPosition } from '../services/game';
+import { PartyPosition } from '../../services/game';
 
 /** What WorldScene needs from whichever view is showing the current map. */
 export interface MapView {

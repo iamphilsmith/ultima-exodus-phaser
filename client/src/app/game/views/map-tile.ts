@@ -1,4 +1,4 @@
-import type { MapData } from '../services/map';
+import type { MapData } from '../../services/map';
 
 /** Wrap a coordinate onto the map. (C#'s and JS's % can both go negative) */
 export function wrap(value: number, size: number): number {
